@@ -9,6 +9,8 @@ services:
       - ffc-pay-batch-azurite
     image: ffc-pay-batch-verifier-development
     container_name: ffc-pay-batch-verifier-development
+    ports:
+      - "127.0.0.1:3005:3005"
     volumes:
       - ./app:/home/node/app
       - ./package.json:/home/node/package.json:ro
