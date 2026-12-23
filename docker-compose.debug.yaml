@@ -1,3 +1,0 @@
-services:
-  ffc-pay-batch-verifier:
-    command: npm run start:debug
